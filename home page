@@ -1,7 +1,6 @@
 <!DOCTYPE html>
 
 <link rel="icon" href="logo.png">
-Komori
 
 <style>
 body {
@@ -12,73 +11,6 @@ body {
 }
 </style>
 
-<center>
-<html>
-  <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Kormori</title>
-    <!-- The style.css file allows you to change the look of your web pages.
-         If you include the next line in all your web pages, they will all share the same look.
-         This makes it easier to make new pages for your site. -->
-    <link href="/style.css" rel="stylesheet" type="text/css" media="all">
-  </head>
-  <body>
-    <h1><h1 style=""><b>Welcome To Komori!</b></h1></h1>
-    <p>An Anilist anime tracking app, By: AN </p>
-    <p>Please report issues, thanks...</p>
-   <img src="logo.png" 
-     width="400" 
-     height="300" />
-     <html>
-     <center>
-     <a href="https://github.com/MarshMeadow/Komori/releases/download/v0.11/11.apk"><img src="down.png" width="400" 
-     height="150" /></a> 
-     <center>
-<head>
-<style>
-
-* {
-  box-sizing: border-box;
-}
-
-.column {
-  float: left;
-  width: 33.33%;
-  padding: 5px;
-}
-
-/* Clearfix (clear floats) */
-.row::after {
-  content: "";
-  clear: both;
-  display: table;
-}
-</style>
-</head>
-<body>
-
-<div class="row">
-  <div class="column">
-    <img src="screen-0.png" style="width:80%">
-  </div>
-  <div class="column">
-    <img src="screen-1.png" style="width:80%">
-  </div>
-  <div class="column">
-    <img src="screen-3.png" style="width:80%">
-</div>
-
-</body>
-</html>
- 
-  <p style="background-color:transparent;color:white;">Note that this is not for streaming, it's for tracking what you watch.</p>
-  <a href="https://komori.neocities.org/discord">Discord</a> -
-  <a href="https://komori.neocities.org/contact">Contact</a>
-  </body>
-</html>
-<center>
-<html>
 
 <head>
 <meta name="viewport" content="width=device-width, initial-scale=1">
@@ -146,7 +78,7 @@ body {
     <a href="#"><a href="https://www.deviantart.com/ianart820/art/Anime-Cat-Alone-Landscape-841882636">Wall</a></a>
   </div>
 </div>
- <p style="background-color:transparent;color:white;"><span style="font-size:30px;cursor:pointer" onclick="openNav()">&#9776; <b>Open</b></span></p>
+ <p style="background-color:transparent;color:white;"><span style="font-size:30px;cursor:pointer" onclick="openNav()">&#9776; <b>Komori</b></span></p>
 
 <script>
 function openNav() {
@@ -158,3 +90,72 @@ function closeNav() {
 </script>  
 </body>
 </html>
+
+<center>
+<html>
+  <head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Kormori</title>
+    <!-- The style.css file allows you to change the look of your web pages.
+         If you include the next line in all your web pages, they will all share the same look.
+         This makes it easier to make new pages for your site. -->
+    <link href="/style.css" rel="stylesheet" type="text/css" media="all">
+  </head>
+  <body>
+    <h1><h1 style=""><b>Welcome To Komori!</b></h1></h1>
+    <p>An Anilist anime tracking app, By: AN </p>
+    <p>Please report issues, thanks...</p>
+   <img src="logo.png" 
+     width="400" 
+     height="300" />
+     <html>
+     <center>
+     <a href="https://github.com/MarshMeadow/Komori/releases/download/v0.11/11.apk"><img src="down.png" width="400" 
+     height="150" /></a> 
+     <center>
+<head>
+<style>
+
+* {
+  box-sizing: border-box;
+}
+
+.column {
+  float: left;
+  width: 33.33%;
+  padding: 5px;
+}
+
+/* Clearfix (clear floats) */
+.row::after {
+  content: "";
+  clear: both;
+  display: table;
+}
+</style>
+</head>
+<body>
+
+<div class="row">
+  <div class="column">
+    <img src="screen-0.png" style="width:80%">
+  </div>
+  <div class="column">
+    <img src="screen-1.png" style="width:80%">
+  </div>
+  <div class="column">
+    <img src="screen-3.png" style="width:80%">
+</div>
+
+</body>
+</html>
+ 
+  <p style="background-color:transparent;color:white;">Note that this is not for streaming, it's for tracking what you watch.</p>
+  <a href="https://komori.neocities.org/discord">Discord</a> -
+  <a href="https://komori.neocities.org/contact">Contact</a>
+  <p> <p>
+  </body>
+</html>
+<center>
+<html>
