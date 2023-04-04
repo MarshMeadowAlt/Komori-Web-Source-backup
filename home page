@@ -4,13 +4,12 @@
 
 <style>
 body {
-  background-image: url('wall2.png');
+  background-image: url('wall.png');
   background-repeat: no-repeat;
   background-attachment: fixed;
   background-size: cover;
 }
 </style>
-
 
 <head>
 <meta name="viewport" content="width=device-width, initial-scale=1">
@@ -96,23 +95,22 @@ function closeNav() {
   <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Kormori</title>
+    <title>Komori</title>
     <!-- The style.css file allows you to change the look of your web pages.
          If you include the next line in all your web pages, they will all share the same look.
          This makes it easier to make new pages for your site. -->
     <link href="/style.css" rel="stylesheet" type="text/css" media="all">
   </head>
   <body>
-    <h1><h1 style=""><b>Welcome To Komori!</b></h1></h1>
-    <p>An Anilist anime tracking app, By: AN </p>
-    <p>Please report issues, thanks...</p>
+    <h1><h1 style=""> <p style="background-color:transparent;color:white;">Welcome to Komori!</p>
+    <h1><h1 style=""> <p style="background-color:transparent;color:white;"> <font size="-1">An Anilist anime tracking app, By: AN</font></p>
+    <h1><h1 style=""> <p style="background-color:transparent;color:white;"> <font size="-1">Discord if problems, thanks.</font></p>
    <img src="logo.png" 
      width="400" 
      height="300" />
      <html>
      <center>
-     <a href="https://github.com/MarshMeadow/Komori/releases/download/v0.11/0.11.apk"><img src="down.png" width="400" 
-     height="150" /></a> 
+     <a href="https://github.com/MarshMeadow/Komori/releases/download/v0.11/0.11.apk"><img src="down1.png"><a>
      <center>
 <head>
 <style>
@@ -150,11 +148,11 @@ function closeNav() {
 
 </body>
 </html>
- 
-  <p style="background-color:transparent;color:white;">Note that this is not for streaming, it's for tracking what you watch.</p>
-  <a href="https://komori.neocities.org/discord">Discord</a> -
-  <a href="https://komori.neocities.org/contact">Contact</a>
-  <p> <p>
+  <a href="https://komori.neocities.org/discord"><font size="-1">Discord</font></a> <font size="-1">-</font>
+  <a href="https://komori.neocities.org/contact"><font size="-1">Discord</font></a>
+
+    <p><font size="-1"> <p style="background-color:transparent;color:white;"> Note that this is not for streaming, it's for tracking what you watch.</font></p>
+    <p> <p>
   </body>
 </html>
 <center>
