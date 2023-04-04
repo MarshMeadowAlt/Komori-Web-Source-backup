@@ -1,0 +1,158 @@
+<!DOCTYPE html>
+
+<link rel="icon" href="logo.png">
+Komori
+
+<style>
+body {
+  background-image: url('wall.png');
+  background-repeat: no-repeat;
+  background-attachment: fixed;
+  background-size: cover;
+}
+</style>
+
+<center>
+<html>
+  <head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>NekoBox</title>
+    <!-- The style.css file allows you to change the look of your web pages.
+         If you include the next line in all your web pages, they will all share the same look.
+         This makes it easier to make new pages for your site. -->
+    <link href="/style.css" rel="stylesheet" type="text/css" media="all">
+  </head>
+  <body>
+    <h1><h1 style=""><b>Welcome To Komori!</b></h1></h1>
+    <p>An Anilist anime tracking app, By: AN </p>
+    <p>Please report issues, thanks...</p>
+   <img src="logo.png" 
+     width="400" 
+     height="300" />
+     <html>
+     <center>
+     <a href="https://github.com/MarshMeadow/Komori/releases/download/v0.11/11.apk"><img src="down.png" width="400" 
+     height="150" />></a> 
+     <center>
+<head>
+<style>
+
+* {
+  box-sizing: border-box;
+}
+
+.column {
+  float: left;
+  width: 33.33%;
+  padding: 5px;
+}
+
+/* Clearfix (clear floats) */
+.row::after {
+  content: "";
+  clear: both;
+  display: table;
+}
+</style>
+</head>
+<body>
+
+<div class="row">
+  <div class="column">
+    <img src="screen-0.png" style="width:80%">
+  </div>
+  <div class="column">
+    <img src="screen-1.png" style="width:80%">
+  </div>
+  <div class="column">
+    <img src="screen-3.png" style="width:80%">
+</div>
+
+</body>
+</html>
+ 
+  <p style="background-color:transparent;color:white;">Note that this is not for streaming, it's for tracking what you watch.</p>
+  </body>
+</html>
+<center>
+<html>
+
+<head>
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<style>
+body {
+  font-family: 'Lato', sans-serif;
+}
+.overlay {
+  height: 0%;
+  width: 100%;
+  position: fixed;
+  z-index: 1;
+  top: 0;
+  left: 0;
+  background-color: rgb(0,0,0);
+  background-color: rgba(0,0,0, 0.9); 
+  overflow-y: hidden;
+  transition: 0.5s;
+}
+.overlay-content {
+  position: relative;
+  top: 25%;
+  width: 100%;
+  text-align: center;
+  margin-top: 30px;
+}
+.overlay a {
+  padding: 8px;
+  text-decoration: none;
+  font-size: 36px;
+  color: #818181;
+  display: block;
+  transition: 0.3s;
+}
+.overlay a:hover, .overlay a:focus {
+  color: #f1f1f1;
+}
+.overlay .closebtn {
+  position: absolute;
+  top: 20px;
+  right: 45px;
+  font-size: 60px;
+}
+@media screen and (max-height: 450px) {
+  .overlay {overflow-y: auto;}
+  .overlay a {font-size: 20px}
+  .overlay .closebtn {
+  font-size: 40px;
+  top: 15px;
+  right: 35px;
+  }
+}
+</style>
+</head>
+<body>
+<div id="myNav" class="overlay">
+  <a href="javascript:void(0)" class="closebtn" onclick="closeNav()">&times;</a>
+  <div class="overlay-content">
+     <a href="#"><a href="">About (Error)</a></a>
+    <a href="#"><a href="">Dev (Coming!)</a></a>
+     <a href="#"><a href="https://github.com/MarshMeadow/Komori">GitHub</a></a>
+     <a href="#"><a href="https://mega.nz/folder/4D8jFKjZ#dhCKbPcad_uwGv6gU1ApnA">Back-Up</a></a>
+    <a href="#"><a href="https://discord.gg/TNmYrAwWdd">Discord</a></a>
+    <a href="#"><a href="https://forms.gle/iadsRSTfkdSAmLzx6">Contact</a></a>
+    <a href="#"><a href="https://www.deviantart.com/ianart820/art/Anime-Cat-Alone-Landscape-841882636">Wall</a></a>
+  </div>
+</div>
+ <p style="background-color:transparent;color:white;"><span style="font-size:30px;cursor:pointer" onclick="openNav()">&#9776; <b>Open</b></span></p>
+
+<script>
+function openNav() {
+  document.getElementById("myNav").style.height = "100%";
+}
+function closeNav() {
+  document.getElementById("myNav").style.height = "0%";
+}
+</script>  
+</body>
+</html>
