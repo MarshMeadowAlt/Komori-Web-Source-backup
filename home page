@@ -73,6 +73,7 @@ body {
 </html>
  
   <p style="background-color:transparent;color:white;">Note that this is not for streaming, it's for tracking what you watch.</p>
+  <a href="https://komori.neocities.org/contact">Contact</a>
   </body>
 </html>
 <center>
@@ -137,10 +138,10 @@ body {
   <div class="overlay-content">
      <a href="#"><a href="https://komori.neocities.org/about">About</a></a>
     <a href="#"><a href="">Dev (Coming!)</a></a>
-     <a href="#"><a href="https://github.com/MarshMeadow/Komori">GitHub</a></a>
+     <a href="#"><a href="https://komori.neocities.org/releases">GitHub</a></a>
      <a href="#"><a href="https://mega.nz/folder/4D8jFKjZ#dhCKbPcad_uwGv6gU1ApnA">Back-Up</a></a>
     <a href="#"><a href="https://discord.gg/TNmYrAwWdd">Discord</a></a>
-    <a href="#"><a href="https://forms.gle/iadsRSTfkdSAmLzx6">Contact</a></a>
+    <a href="#"><a href="https://komori.neocities.org/contact">Contact</a></a>
     <a href="#"><a href="https://www.deviantart.com/ianart820/art/Anime-Cat-Alone-Landscape-841882636">Wall</a></a>
   </div>
 </div>
