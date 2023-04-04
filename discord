@@ -1,0 +1,27 @@
+<meta http-equiv="Refresh" content="0; url='https://discord.gg/TNmYrAwWdd'" />
+
+<!DOCTYPE html>
+<link rel="icon" href="logo.png">
+
+<body bgcolor=”#800000">
+
+<head>
+    <body text="#ffffff" link="#ff0000" vlink="#ff0000" alink="#ff0000">
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Discord</title>
+    <style>
+      body {
+        font-family: Arial, Helvetica, sans-serif;
+      }
+    </style>
+  </head>
+
+<center>
+      <h1>Komori Discord</h1>
+      <img src="logo.png" width="120" height="90" alt="HTML Dog">
+      <h2></h2>
+      <button class="buttonload">
+  <i class="fa fa-refresh fa-spin"></i>Downloading
+</button>
+    </center>
