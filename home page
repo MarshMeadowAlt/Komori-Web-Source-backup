@@ -136,13 +136,13 @@ function closeNav() {
 
 <div class="row">
   <div class="column">
-    <img src="screen-0.webp" style="width:80%">
+    <img src="sscreen-0.webp" style="width:80%">
   </div>
   <div class="column">
-    <img src="screen-1.webp" style="width:80%">
+    <img src="sscreen-1.webp" style="width:80%">
   </div>
   <div class="column">
-    <img src="screen-3.webp" style="width:80%">
+    <img src="sscreen-3.webp" style="width:80%">
 </div>
 
 </body>
