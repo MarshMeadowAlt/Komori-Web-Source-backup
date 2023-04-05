@@ -1,6 +1,6 @@
 <!DOCTYPE html>
 
-<link rel="icon" href="logo.png">
+<link rel="icon" href="logo.webp">
 <style>
 body {
   background-image: url('wall2.png');
@@ -104,12 +104,12 @@ function closeNav() {
     <h1><h1 style=""> <p style="background-color:transparent;color:white;">Welcome to Komori!</p>
     <h1><h1 style=""> <p style="background-color:transparent;color:white;"> <font size="-1">An Anilist anime tracking app, By: AN</font></p>
     <h1><h1 style=""> <p style="background-color:transparent;color:white;"> <font size="-1">Discord if problems, thanks.</font></p>
-   <img src="logo.png" 
+   <img src="logo.webp" 
      width="400" 
      height="300" />
      <html>
      <center>
-     <a href="https://github.com/MarshMeadow/Komori/releases/download/v0.11/0.11.apk"><img src="down1.png"><a>
+     <a href="https://github.com/MarshMeadow/Komori/releases/download/v0.11/0.11.apk"><img src="down1.webp"><a>
      <center>
 <head>
 <style>
@@ -136,13 +136,13 @@ function closeNav() {
 
 <div class="row">
   <div class="column">
-    <img src="screen-0.png" style="width:80%">
+    <img src="screen-0.webp" style="width:80%">
   </div>
   <div class="column">
-    <img src="screen-1.png" style="width:80%">
+    <img src="screen-1.webp" style="width:80%">
   </div>
   <div class="column">
-    <img src="screen-3.png" style="width:80%">
+    <img src="screen-3.webp" style="width:80%">
 </div>
 
 </body>
