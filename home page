@@ -64,8 +64,9 @@ body {
 </style>
 </head>
 <body>
-<div id="myNav" class="overlay">
-  <a href="javascript:void(0)" class="closebtn" onclick="closeNav()">&times;</a>
+ <div id="myNav" class="overlay">
+  <img src="logo.webp"width="200">
+     <height="150"><a href="javascript:void(0)" class="closebtn" onclick="closeNav()">&times;</a>
   <div class="overlay-content">
      <a href="#"><a href="https://komori.neocities.org/about">About</a></a>
     <a href="#"><a href="">App Dev (Coming!)</a></a>
@@ -94,7 +95,7 @@ function closeNav() {
   <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Komori</title>
+    <title>Komori</title> 
     <!-- The style.css file allows you to change the look of your web pages.
          If you include the next line in all your web pages, they will all share the same look.
          This makes it easier to make new pages for your site. -->
@@ -109,7 +110,8 @@ function closeNav() {
      height="300" />
      <html>
      <center>
-     <a href="https://github.com/MarshMeadow/Komori/releases/download/v0.11/0.11.apk"><img src="down1.webp"><a>
+     <a href="https://github.com/MarshMeadow/Komori/releases/download/v0.11/0.11.apk"><img src="down2.webp"width="400" 
+     height="200"><a>
      <center>
 <head>
 <style>
