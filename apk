@@ -19,7 +19,7 @@
 
 <center>
       <h1>Latest 0.11</h1>
-      <img src="logo.png" width="120" height="90" alt="HTML Dog">
+      <img src="logo.webp" width="120" height="90" alt="HTML Dog">
       <h2></h2>
       <button class="buttonload">
   <i class="fa fa-refresh fa-spin"></i>Downloading
