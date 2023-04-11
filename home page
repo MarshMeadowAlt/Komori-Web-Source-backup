@@ -116,6 +116,7 @@ function closeNav() {
 <head>
 <style>
 
+
 * {
   box-sizing: border-box;
 }
@@ -138,20 +139,43 @@ function closeNav() {
 
 <div class="row">
   <div class="column">
-    <img src="sscreen-0.webp" style="width:80%">
+    <img src="sscreen-0.webp" style="width:100%">
   </div>
   <div class="column">
-    <img src="sscreen-1.webp" style="width:80%">
+    <img src="sscreen-1.webp" style="width:100%">
   </div>
   <div class="column">
-    <img src="sscreen-3.webp" style="width:80%">
+    <img src="sscreen-3.webp" style="width:100%">
 </div>
-
+     <center>
 </body>
 </html>
   <a href="https://komori.neocities.org/discord"><font size="-1">Discord</font></a> <font size="-1">-</font>
   <a href="https://komori.neocities.org/contact"><font size="-1">Contact</font></a>
+       <center>
+     <html>
+     <body>
+     <input type="text" value="https://komori.neocities.org/apk" id="myInput">
+     <button onclick="myFunction()">Share Download Link!</button>
+     <script>
+function myFunction() {
+  // Get the text field
+  var copyText = document.getElementById("myInput");
 
+  // Select the text field
+  copyText.select();
+  copyText.setSelectionRange(0, 99999); // For mobile devices
+
+  // Copy the text inside the text field
+  navigator.clipboard.writeText(copyText.value);
+  
+  // Alert the copied text
+  alert("Copied the text: " + copyText.value);
+}
+</script>
+
+</body>
+</html>
     <p><font size="-1"> <p style="background-color:transparent;color:white;"> Note that this is not for streaming, it's for tracking what you watch.</font></p>
     <p> <p>
   </body>
