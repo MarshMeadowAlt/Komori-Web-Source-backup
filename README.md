@@ -1,8 +1,8 @@
-# 🍃 Komori Website (Archived)
+# 🍃 Unofficial Komori Website (Archived)
 
 > **This repository is archived and is no longer maintained.**
 
-The original **Komori website** has been discontinued and will **no longer receive updates, maintenance, or support**.
+The **Unofficial Komori website** has been discontinued and will **no longer receive updates, maintenance, or support**.
 
 ## 📢 Project Status
 
@@ -19,12 +19,12 @@ This repository is kept online for archival purposes only.
 
 # 📦 Looking for Komori?
 
-The main Komori repository is still available and will remain online.
+The main **Unofficial Komori Repository** is still available and will remain online.
 
 ## 👉 Main Repository
 
 **GitHub:**  
-https://github.com/MarshMeadow/Komori
+https://github.com/MarshMeadow/Unoffical-Komori-Repo
 
 Please use that repository instead of this one.
 
@@ -42,17 +42,19 @@ Rather than deleting the repository, it has been preserved so existing links con
 
 This repository is provided **as-is**.
 
-No pull requests, issues, or feature requests will be reviewed.
+- Pull requests will not be reviewed.
+- Issues will not receive responses.
+- Feature requests will not be accepted.
 
 ---
 
-# ❤️ Thanks
+# ❤️ Thank You
 
 Thank you to everyone who visited, shared, or contributed to this project.
 
-Please continue supporting the main Komori repository.
+Please continue supporting the main repository:
 
-👉 https://github.com/MarshMeadow/Komori
+👉 https://github.com/MarshMeadow/Unoffical-Komori-Repo
 
 ---
 
