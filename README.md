@@ -2,6 +2,10 @@
 
 ---
 
+> **Backup/clone of [MarshMeadow/Komori-Web-Source](https://github.com/MarshMeadow/Komori-Web-Source)** — mirrored copy for archival; development happens on the original repo.
+
+---
+
 # 🍃 Unofficial Komori Website (Archived)
 
 > **This repository is archived and is no longer maintained.**
